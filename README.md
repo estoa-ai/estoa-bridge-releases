@@ -18,3 +18,7 @@ The installer checks each download's SHA-256 and its Ed25519 signature before in
 - `manifest.json`: its version and SHA-256
 - `manifest.json.sig`: the Ed25519 signature over `manifest.json`
 - `install.sh`: the installer
+
+## Licence
+
+MIT, see LICENSE.
